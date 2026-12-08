@@ -1,4 +1,4 @@
-ertrtermbhqweouujkimport fs from "fs";
+import fs from "fs";
 import path from "path";
 import Parser from "rss-parser";
 import * as cheerio from "cheerio";
